@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SchoolDash.API/SchoolDash.API.csproj" />
+  <Project Path="SchoolDash.Application/SchoolDash.Application.csproj" />
+  <Project Path="SchoolDash.Domain/SchoolDash.Domain.csproj" />
+  <Project Path="SchoolDash.Infrastructure/SchoolDash.Infrastructure.csproj" />
+</Solution>
